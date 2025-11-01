@@ -1,0 +1,5 @@
+corruption,label_flip_rate
+gaussian_noise,0.875
+blur,0.5
+brightness_down,0.125
+contrast_up,0.5
